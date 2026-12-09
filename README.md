@@ -1,5 +1,5 @@
-# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+# Ex. No. 6.1 - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+### DATE: 09-12-2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -30,23 +30,34 @@
 ### d. Path Planning:
 ### Path planning helps to improve the printed surface quality, shape accuracy and infill distribution quality. There are various ways for path planning which can be used to print the objects which may affect the following factors in objects like raster path, grid path, spiral path and zigzag path.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/baef8515-67d7-4c96-accc-4ee88035c9e7)
-
 ### ●	All the processes related to pre-processing will be shown on the screen.
 ### ●	Select CAD file preparation from the visible list.
 ### ●	When the first process is selected then it will open in the blank space in the left side of the screen.
 ### ●	Select the options of process of pre-processing in the sequence in which they are shown.
 ### ●	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the process to be selected.
 
-## OUTPUT:
-![123_1](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ec8dafd7-cb7c-4a5b-936c-41e86a32a9da)
-![123_2](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/c071a941-e5b4-4b31-af63-5f9fe08cd0fb)
-![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
-
 ## Output:
+### Step 1 - CAD File Design Considerations
+<img width="465" height="380" alt="image" src="https://github.com/user-attachments/assets/cd3b5d5e-a8a1-40fe-b3fb-e9f50b1a0f0c" />
 
-### Name:
-### Register Number:
+### Step 2 - Coding of STL Files
+<img width="465" height="300" alt="image" src="https://github.com/user-attachments/assets/0bf257bd-974c-4e68-8bc8-bb2ea478ea54" />
+
+### Step 3 - Printing Orientation
+<img width="465" height="390" alt="image" src="https://github.com/user-attachments/assets/3f359334-545d-4785-8431-afe0f8079e17" />
+
+### Step 4 - Support Structure
+<img width="465" height="295" alt="image" src="https://github.com/user-attachments/assets/70fc6dab-4839-4b21-a812-0fb4988ce213" />
+
+### Step 5 - Slicing Methods
+<img width="465" height="395" alt="image" src="https://github.com/user-attachments/assets/0b069c21-f9d1-4467-b819-42746a8cc675" />
+
+### Step 6 - Path Planning Patterns
+<img width="465" height="390" alt="image" src="https://github.com/user-attachments/assets/1ef8d047-6344-4b09-a720-3fc10482bf6e" />
+
+
+### Name: SABARISHWARAR S.P
+### Register Number: 26010660
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
